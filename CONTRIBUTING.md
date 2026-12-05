@@ -23,8 +23,8 @@ Trabaja siempre en copias aisladas para no alterar la copia principal ni los dat
 1. **Código:** crea cada rama de trabajo desde `dev` en una copia aislada con `git worktree`, y elimínala al integrar el cambio:
 
    ```bash
-   git worktree add ../prueba-<rama> -b <rama> origin/dev
-   git worktree remove ../prueba-<rama>
+   git worktree add ../api-django-<rama> -b <rama> origin/dev
+   git worktree remove ../api-django-<rama>
    ```
 
 2. **Datos:** usa solo datos ficticios en ejemplos, validaciones manuales y capturas de [docs/evidencias/](docs/evidencias/).
