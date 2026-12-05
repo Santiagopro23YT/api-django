@@ -17,6 +17,7 @@ class Persona(models.Model):
 
 
 class Profesor(Persona):
+    id_profesores = models.BigAutoField(primary_key=True)
     profesion = models.CharField(max_length=120)
     codigo = models.CharField(max_length=30, unique=True)
     especialidad = models.CharField(max_length=120)
@@ -38,6 +39,7 @@ class Profesor(Persona):
 
 
 class Aprendiz(Persona):
+    id_aprendices = models.BigAutoField(primary_key=True)
     contacto = models.CharField(max_length=120)
 
     class Meta:
@@ -61,16 +63,18 @@ class Curso(models.Model):
         TITULADA = "Formación titulada", "Formación titulada"
         COMPLEMENTARIA = "Formación complementaria", "Formación complementaria"
 
+    id_cursos = models.BigAutoField(primary_key=True)
+    profesor = models.ForeignKey(
+        Profesor,
+        on_delete=models.PROTECT,
+        related_name="cursos",
+        db_column="id_profesores",
+    )
     codigo = models.CharField(max_length=30, unique=True)
     nombre = models.CharField(max_length=150)
     descripcion = models.TextField()
     duracion_horas = models.PositiveIntegerField(validators=[MinValueValidator(1)])
     modalidad = models.CharField(max_length=40, choices=Modalidad.choices)
-    profesor = models.ForeignKey(
-        Profesor,
-        on_delete=models.PROTECT,
-        related_name="cursos",
-    )
     creado_en = models.DateTimeField(auto_now_add=True)
 
     class Meta:
@@ -98,15 +102,18 @@ class Inscripcion(models.Model):
     MINIMO_CALIFICACIONES = 3
     NOTA_APROBACION = Decimal("3.0")
 
+    id_inscripciones = models.BigAutoField(primary_key=True)
     aprendiz = models.ForeignKey(
         Aprendiz,
         on_delete=models.PROTECT,
         related_name="inscripciones",
+        db_column="id_aprendices",
     )
     curso = models.ForeignKey(
         Curso,
         on_delete=models.PROTECT,
         related_name="inscripciones",
+        db_column="id_cursos",
     )
     fecha = models.DateField(default=date.today)
     estado = models.CharField(
@@ -120,7 +127,7 @@ class Inscripcion(models.Model):
         db_table = "inscripciones"
         verbose_name = "Inscripción"
         verbose_name_plural = "Inscripciones"
-        ordering = ["-fecha", "-id"]
+        ordering = ["-fecha", "-id_inscripciones"]
         constraints = [
             models.UniqueConstraint(
                 fields=["aprendiz", "curso"],
@@ -150,10 +157,12 @@ class Inscripcion(models.Model):
 
 
 class Calificacion(models.Model):
+    id_calificaciones = models.BigAutoField(primary_key=True)
     inscripcion = models.ForeignKey(
         Inscripcion,
         on_delete=models.CASCADE,
         related_name="calificaciones",
+        db_column="id_inscripciones",
     )
     valor = models.DecimalField(
         max_digits=3,
@@ -169,7 +178,7 @@ class Calificacion(models.Model):
         db_table = "calificaciones"
         verbose_name = "Calificación"
         verbose_name_plural = "Calificaciones"
-        ordering = ["id"]
+        ordering = ["id_calificaciones"]
         constraints = [
             models.CheckConstraint(
                 condition=models.Q(valor__gte=Decimal("0.00"))
