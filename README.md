@@ -128,6 +128,7 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 | Evaluación `GET /api/inscripciones/1/calificaciones/` (promedio y resultado) | [06-api-inscripcion-calificaciones.png](docs/evidencias/06-api-inscripcion-calificaciones.png) |
 | Informe consolidado `GET /api/cursos/1/informe/` en ejecución | [07-api-curso-informe.png](docs/evidencias/07-api-curso-informe.png) |
 | Documentación interactiva Swagger UI (`/api/docs/`) | [08-swagger-docs.png](docs/evidencias/08-swagger-docs.png) |
+| Contenedor PostgreSQL, volumen persistente y registros en BD | [09-docker-volumen-persistencia.png](docs/evidencias/09-docker-volumen-persistencia.png) |
 
 ## Documentación
 
