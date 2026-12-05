@@ -54,9 +54,20 @@ INSTALLED_APPS = [
     # Terceros
     "corsheaders",
     "rest_framework",
+    "drf_spectacular",
     # Apps locales
     "api",
 ]
+
+REST_FRAMEWORK = {
+    "DEFAULT_SCHEMA_CLASS": "drf_spectacular.openapi.AutoSchema",
+}
+
+SPECTACULAR_SETTINGS = {
+    "TITLE": "API de Gestión Académica",
+    "DESCRIPTION": "Documentación interactiva de la API REST de gestión académica con Django, DRF y PostgreSQL.",
+    "VERSION": "1.0.0",
+}
 
 MIDDLEWARE = [
     "corsheaders.middleware.CorsMiddleware",
