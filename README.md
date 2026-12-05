@@ -124,6 +124,7 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 | Informe consolidado `GET /api/cursos/1/informe/` en ejecución | [07-api-curso-informe.png](docs/evidencias/07-api-curso-informe.png) |
 | Documentación interactiva Swagger UI (`/api/docs/`) | [08-swagger-docs.png](docs/evidencias/08-swagger-docs.png) |
 | Contenedor PostgreSQL, volumen persistente y registros en BD | [09-docker-volumen-persistencia.png](docs/evidencias/09-docker-volumen-persistencia.png) |
+| Ejecución y logs de PostgreSQL con `docker-compose.yml` | [10-docker-compose-ejecucion.png](docs/evidencias/10-docker-compose-ejecucion.png) |
 
 ## Documentación
 
