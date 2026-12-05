@@ -2,14 +2,15 @@
 
 API REST construida con **Python**, **Django**, **Django REST Framework (DRF)** y **PostgreSQL** para administrar profesores, aprendices, cursos de formación, inscripciones y calificaciones con persistencia relacional.
 
-Este proyecto adapta los requerimientos y reglas de negocio de [`sistema-gestion-academica`](https://github.com/Santiagopro23YT/sistema-gestion-academica) —originalmente una aplicación de consola con almacenamiento temporal en memoria— a una API web con base de datos persistente, documentación OpenAPI y pruebas automatizadas.
+Este proyecto adapta los requerimientos y reglas de negocio de [`sistema-gestion-academica`](https://github.com/Santiagopro23YT/sistema-gestion-academica) —originalmente una aplicación de consola con almacenamiento temporal en memoria— a una API web con base de datos persistente y documentación OpenAPI.
 
 ## Arquitectura
 
 | Capa | Ubicación | Contenido |
 |---|---|---|
 | Configuración | `config/` | `settings.py` (variables de entorno, PostgreSQL, DRF, `drf-spectacular` y CORS), `urls.py`, `asgi.py` y `wsgi.py`. |
-| Dominio y API REST | `api/` | `models.py`, `serializers.py`, `views.py`, `urls.py`, `admin.py`, `migrations/` y `tests.py`. |
+| Dominio y API REST | `api/` | `models.py`, `serializers.py`, `views.py`, `urls.py`, `admin.py` y `migrations/`. |
+| Esquema relacional | `sql/schema.sql` | Definición SQL en PostgreSQL 16 de tablas, claves foráneas, restricciones `UNIQUE`, `CHECK` e índices. |
 | Persistencia | PostgreSQL 16 | Contenedor Docker con volumen persistente (`postgres_api_data`) o instancia local de PostgreSQL. |
 | Documentación API | `/api/docs/` · `/api/redoc/` | Esquema OpenAPI (`/api/schema/`), Swagger UI y ReDoc con `drf-spectacular`. |
 
@@ -112,15 +113,13 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 - Agrega la IP o dominio permitido a `ALLOWED_HOSTS` en `.env` y ejecuta `python manage.py runserver 0.0.0.0:8000`.
 - Configura los orígenes autorizados con `django-cors-headers` (`CORS_ALLOWED_ORIGINS`) cuando un navegador consuma la API desde otro dominio o puerto.
 
-### Pruebas
+## Evidencias
 
-Con el entorno virtual activado y PostgreSQL disponible:
-
-```bash
-python manage.py test
-```
-
-Django crea y destruye automáticamente una base de datos temporal de pruebas, sin modificar los datos de desarrollo.
+| Evidencia | Captura |
+|---|---|
+| Tablas relacionales y migraciones en PostgreSQL | [01-postgresql-tablas.png](docs/evidencias/01-postgresql-tablas.png) |
+| Panel de administración Django (`/admin/`) con los 5 modelos | [02-admin-modelos.png](docs/evidencias/02-admin-modelos.png) |
+| Respuesta de `GET /api/health/` en ejecución | [03-api-health.png](docs/evidencias/03-api-health.png) |
 
 ## Documentación
 
