@@ -41,7 +41,7 @@ Trabaja siempre en copias aisladas para no alterar la copia principal ni los dat
 Antes de abrir un Pull Request o promover cambios a `qa`:
 
 1. Verifica que el entorno virtual (`venv`) esté activado y que estés usando un archivo `.env` local derivado de `.env.example` (nunca confirmes `.env` en Git).
-2. Comprueba que PostgreSQL esté activo (por ejemplo con `docker ps`) y que el volumen mantenga la persistencia de los datos.
+2. Comprueba que PostgreSQL esté activo (por ejemplo con `docker compose ps` o `docker ps`) y que el volumen mantenga la persistencia de los datos.
 3. Verifica que las migraciones estén al día y aplicadas (`python manage.py makemigrations` y `python manage.py migrate`) y que coincidan con `sql/schema.sql`.
 4. Verifica que la API responda en `GET /api/health/`, comprueba los endpoints activos, el panel `/admin/` y guarda las evidencias actualizadas en `docs/evidencias/`.
 5. Confirma que `git status` no incluya `.env`, `venv/`, `__pycache__/`, `*.pyc`, `db.sqlite3` ni temporales del IDE.
