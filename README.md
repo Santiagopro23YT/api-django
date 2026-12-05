@@ -16,6 +16,8 @@ Este proyecto adapta los requerimientos y reglas de negocio de [`sistema-gestion
 
 ## Modelo de datos y reglas de negocio
 
+![MER - Sistema de Gestión Académica](docs/evidencias/MER.png)
+
 El modelo relacional conserva las entidades, validaciones y reglas de evaluación del sistema educativo original:
 
 - **Persona** *(modelo abstracto)*: `nombre`, `documento` (único) y `edad` (entero mayor que `0`).
@@ -117,6 +119,7 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 
 | Evidencia | Captura |
 |---|---|
+| Modelo Entidad-Relación (MER) | [MER.png](docs/evidencias/MER.png) |
 | Tablas relacionales y migraciones en PostgreSQL | [01-postgresql-tablas.png](docs/evidencias/01-postgresql-tablas.png) |
 | Panel de administración Django (`/admin/`) con los 5 modelos | [02-admin-modelos.png](docs/evidencias/02-admin-modelos.png) |
 | Respuesta de `GET /api/health/` en ejecución | [03-api-health.png](docs/evidencias/03-api-health.png) |
