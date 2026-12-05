@@ -123,6 +123,8 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 | Tablas relacionales y migraciones en PostgreSQL | [01-postgresql-tablas.png](docs/evidencias/01-postgresql-tablas.png) |
 | Panel de administración Django (`/admin/`) con los 5 modelos | [02-admin-modelos.png](docs/evidencias/02-admin-modelos.png) |
 | Respuesta de `GET /api/health/` en ejecución | [03-api-health.png](docs/evidencias/03-api-health.png) |
+| Consulta `GET /api/profesores/1/cursos/` en ejecución | [04-api-profesores-cursos.png](docs/evidencias/04-api-profesores-cursos.png) |
+| Listado y formulario `GET/POST /api/aprendices/` en ejecución | [05-api-aprendices.png](docs/evidencias/05-api-aprendices.png) |
 
 ## Documentación
 
