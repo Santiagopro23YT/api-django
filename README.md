@@ -11,7 +11,7 @@ Este proyecto adapta los requerimientos y reglas de negocio de [`sistema-gestion
 | Configuración | `config/` | `settings.py` (variables de entorno, PostgreSQL, DRF, `drf-spectacular` y CORS), `urls.py`, `asgi.py` y `wsgi.py`. |
 | Dominio y API REST | `api/` | `models.py`, `serializers.py`, `views.py`, `urls.py`, `admin.py` y `migrations/`. |
 | Esquema relacional | `sql/schema.sql` | Definición SQL en PostgreSQL 16 de tablas, claves foráneas, restricciones `UNIQUE`, `CHECK` e índices. |
-| Persistencia | PostgreSQL 16 | Contenedor Docker con volumen persistente (`postgres_api_data`) o instancia local de PostgreSQL. |
+| Persistencia | `docker-compose.yml` · PostgreSQL 16 | Contenedor Docker con volumen persistente (`postgres_api_data`) o instancia local de PostgreSQL. |
 | Documentación API | `/api/docs/` · `/api/redoc/` | Esquema OpenAPI (`/api/schema/`), Swagger UI y ReDoc con `drf-spectacular`. |
 
 ## Modelo de datos y reglas de negocio
@@ -86,16 +86,11 @@ Los endpoints CRUD se implementan con `ModelViewSet` y `DefaultRouter`, y las co
 3. Copia `.env.example` a `.env` y completa las variables (`SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`):
    - **Windows (PowerShell):** `Copy-Item .env.example .env`
    - **Linux / macOS:** `cp .env.example .env`
-4. Levanta PostgreSQL 16 con volumen persistente usando Docker (o configura una base de datos local con las mismas credenciales):
+4. Levanta PostgreSQL 16 con volumen persistente usando Docker Compose (o configura una base de datos local con las mismas credenciales):
    ```bash
-   docker run -d \
-     --name postgres_api_academica \
-     --env-file .env \
-     -p 5432:5432 \
-     -v postgres_api_data:/var/lib/postgresql/data \
-     postgres:16
+   docker compose up -d
    ```
-   *(Si el puerto `5432` está ocupado por otro servicio de PostgreSQL, expón otro puerto como `-p 5433:5432` y actualiza `DB_PORT=5433` en `.env`.)*
+   *(También puedes levantarlo directamente con `docker run -d --name postgres_api_academica --env-file .env -p 5432:5432 -v postgres_api_data:/var/lib/postgresql/data postgres:16`. Si el puerto `5432` está ocupado por otro servicio de PostgreSQL, actualiza `DB_PORT=5433` en `.env`.)*
 5. Aplica las migraciones y levanta el servidor de desarrollo:
    ```bash
    python manage.py makemigrations
