@@ -7,18 +7,18 @@ Registro de los commits del repositorio, agrupados por la integración (Pull Req
 | Requerimiento | Descripción | Commits |
 |---|---|---|
 | **RF1** | Health check `GET /api/health/` y base del proyecto Django + DRF | [`8fd85a4`](https://github.com/Santiagopro23YT/prueba/commit/8fd85a4) |
-| **RF2** | Gestión de profesores (`/api/profesores/` y cursos asignados por profesor) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(modelo y admin; endpoints pendientes)* |
-| **RF3** | Gestión de aprendices (`/api/aprendices/` y cursos por aprendiz) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(modelo y admin; endpoints pendientes)* |
-| **RF4** | Gestión de cursos (`/api/cursos/`, modalidades y asignación de profesor responsable) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(modelo y admin; endpoints pendientes)* |
+| **RF2** | Gestión de profesores (`/api/profesores/` y cursos asignados por profesor) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625), [`4ebecc5`](https://github.com/Santiagopro23YT/prueba/commit/4ebecc5), [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4) |
+| **RF3** | Gestión de aprendices (`/api/aprendices/` y cursos por aprendiz) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625), [`4ebecc5`](https://github.com/Santiagopro23YT/prueba/commit/4ebecc5), [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4) |
+| **RF4** | Gestión de cursos (`/api/cursos/`, modalidades y asignación de profesor responsable) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625), [`4ebecc5`](https://github.com/Santiagopro23YT/prueba/commit/4ebecc5), [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4) |
 | **RF5** | Gestión de inscripciones (`/api/inscripciones/`, estados y unicidad por aprendiz y curso) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(modelo y admin; endpoints pendientes)* |
 | **RF6** | Registro, modificación y consulta de calificaciones (`0.0` a `5.0`) con cálculo de promedio y estado (`Pendiente`, `Aprobado`, `Reprobado`) | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(modelo y admin; endpoints pendientes)* |
 | **RF7** | Informes académicos por curso y de rendimiento por aprendiz | Pendiente |
 | **RNF1** | Persistencia en PostgreSQL (Docker con volumen persistente o instancia local), esquema `sql/schema.sql` y migraciones de Django | [`caef462`](https://github.com/Santiagopro23YT/prueba/commit/caef462), [`218ce16`](https://github.com/Santiagopro23YT/prueba/commit/218ce16), [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`dbcfb5e`](https://github.com/Santiagopro23YT/prueba/commit/dbcfb5e), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) |
 | **RNF2** | Configuración por variables de entorno en `.env` y plantilla `.env.example` | [`caef462`](https://github.com/Santiagopro23YT/prueba/commit/caef462) |
 | **RNF3** | `.gitignore` para `.env`, `venv/`, `__pycache__/`, `db.sqlite3` e IDE | [`caef462`](https://github.com/Santiagopro23YT/prueba/commit/caef462) |
-| **RNF4** | Validaciones de dominio, códigos HTTP estándar y respuestas JSON claras | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931) *(validaciones de modelo; endpoints pendientes)* |
+| **RNF4** | Validaciones de dominio, códigos HTTP estándar y respuestas JSON claras | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`4ebecc5`](https://github.com/Santiagopro23YT/prueba/commit/4ebecc5), [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4) |
 | **RNF5** | Documentación interactiva OpenAPI / Swagger (`drf-spectacular`) y panel `/admin/` | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(panel `/admin/`; Swagger pendiente)* |
-| **RNF6** | Documentación del repositorio (`README.md`, `CONTRIBUTING.md`, `docs/COMMITS.md`, `CHANGELOG.md`) y evidencias de ejecución en `docs/evidencias/` | [`315ea52`](https://github.com/Santiagopro23YT/prueba/commit/315ea52), [`8b13fd2`](https://github.com/Santiagopro23YT/prueba/commit/8b13fd2), [`ce7320d`](https://github.com/Santiagopro23YT/prueba/commit/ce7320d), [`59c8262`](https://github.com/Santiagopro23YT/prueba/commit/59c8262), [`2f9c3a2`](https://github.com/Santiagopro23YT/prueba/commit/2f9c3a2) |
+| **RNF6** | Documentación del repositorio (`README.md`, `CONTRIBUTING.md`, `docs/COMMITS.md`, `CHANGELOG.md`) y evidencias de ejecución en `docs/evidencias/` | [`315ea52`](https://github.com/Santiagopro23YT/prueba/commit/315ea52), [`8b13fd2`](https://github.com/Santiagopro23YT/prueba/commit/8b13fd2), [`ce7320d`](https://github.com/Santiagopro23YT/prueba/commit/ce7320d), [`59c8262`](https://github.com/Santiagopro23YT/prueba/commit/59c8262), [`2f9c3a2`](https://github.com/Santiagopro23YT/prueba/commit/2f9c3a2), [`f15c846`](https://github.com/Santiagopro23YT/prueba/commit/f15c846), [`63841f7`](https://github.com/Santiagopro23YT/prueba/commit/63841f7) |
 
 ## [En preparación] — API de Gestión Académica (Django + DRF + PostgreSQL)
 
@@ -47,3 +47,13 @@ Adaptación del proyecto de consola [`sistema-gestion-academica`](https://github
 - [`dbcfb5e`](https://github.com/Santiagopro23YT/prueba/commit/dbcfb5e) refactor(sql): usar nombres explicitos de claves en schema.sql — **RNF1**
 - [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) refactor(models): alinear claves de modelos y admin con schema.sql — **RF2, RF3, RF4, RF5, RF6, RNF1, RNF5**
 - [`2f9c3a2`](https://github.com/Santiagopro23YT/prueba/commit/2f9c3a2) docs: agregar diagrama mer a evidencias y enlazarlo en readme — **RNF6**
+
+### Cierre del entregable 2 ([#16](https://github.com/Santiagopro23YT/prueba/pull/16), [#17](https://github.com/Santiagopro23YT/prueba/pull/17), [#18](https://github.com/Santiagopro23YT/prueba/pull/18))
+
+- [`f15c846`](https://github.com/Santiagopro23YT/prueba/commit/f15c846) docs: actualizar evidencia de tablas y migraciones en postgresql — **RNF6**
+- [`63841f7`](https://github.com/Santiagopro23YT/prueba/commit/63841f7) docs: registrar commits y prs de entregables 1 y 2 en changelog — **RNF6**
+
+### Entregable 3 — CRUD de profesores, aprendices y cursos
+
+- [`4ebecc5`](https://github.com/Santiagopro23YT/prueba/commit/4ebecc5) feat(serializers): crear serializers de profesores, aprendices y cursos — **RF2, RF3, RF4, RNF4**
+- [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4) feat(views): exponer crud y consultas de profesores, aprendices y cursos — **RF2, RF3, RF4, RNF4**
