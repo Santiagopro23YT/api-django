@@ -125,6 +125,8 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 | Respuesta de `GET /api/health/` en ejecución | [03-api-health.png](docs/evidencias/03-api-health.png) |
 | Consulta `GET /api/profesores/1/cursos/` en ejecución | [04-api-profesores-cursos.png](docs/evidencias/04-api-profesores-cursos.png) |
 | Listado y formulario `GET/POST /api/aprendices/` en ejecución | [05-api-aprendices.png](docs/evidencias/05-api-aprendices.png) |
+| Evaluación `GET /api/inscripciones/1/calificaciones/` (promedio y resultado) | [06-api-inscripcion-calificaciones.png](docs/evidencias/06-api-inscripcion-calificaciones.png) |
+| Informe consolidado `GET /api/cursos/1/informe/` en ejecución | [07-api-curso-informe.png](docs/evidencias/07-api-curso-informe.png) |
 
 ## Documentación
 
