@@ -1,0 +1,14 @@
+# Entorno virtual y caché de Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Variables de entorno y bases de datos locales
+.env
+db.sqlite3
+
+# Temporales de IDE y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
