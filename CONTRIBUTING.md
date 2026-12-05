@@ -27,8 +27,7 @@ Trabaja siempre en copias aisladas para no alterar la copia principal ni los dat
    git worktree remove ../prueba-<rama>
    ```
 
-2. **Pruebas:** `python manage.py test` crea y destruye automáticamente una base de datos temporal de pruebas en PostgreSQL, sin tocar los datos de desarrollo.
-3. **Datos:** usa solo datos ficticios en pruebas, ejemplos y capturas.
+2. **Datos:** usa solo datos ficticios en ejemplos, validaciones manuales y capturas de [docs/evidencias/](docs/evidencias/).
 
 ## Issues
 
@@ -37,16 +36,15 @@ Trabaja siempre en copias aisladas para no alterar la copia principal ni los dat
 - Para una mejora, explica la necesidad, el alcance y el resultado esperado.
 - Usa datos ficticios en ejemplos, variables de plantilla y capturas; nunca expongas credenciales reales ni archivos `.env`.
 
-## Pruebas locales en entorno controlado
+## Verificación local en entorno controlado
 
 Antes de abrir un Pull Request o promover cambios a `qa`:
 
 1. Verifica que el entorno virtual (`venv`) esté activado y que estés usando un archivo `.env` local derivado de `.env.example` (nunca confirmes `.env` en Git).
 2. Comprueba que PostgreSQL esté activo (por ejemplo con `docker ps`) y que el volumen mantenga la persistencia de los datos.
-3. Verifica que las migraciones estén al día y aplicadas (`python manage.py makemigrations` y `python manage.py migrate`).
-4. Ejecuta las pruebas automatizadas con `python manage.py test` en tu copia aislada.
-5. Verifica que la API responda en `GET /api/health/`, prueba los endpoints de `profesores`, `aprendices`, `cursos`, `inscripciones`, `calificaciones` e informes, y confirma que la documentación interactiva cargue en `/api/docs/`.
-6. Confirma que `git status` no incluya `.env`, `venv/`, `__pycache__/`, `*.pyc`, `db.sqlite3` ni temporales del IDE.
+3. Verifica que las migraciones estén al día y aplicadas (`python manage.py makemigrations` y `python manage.py migrate`) y que coincidan con `sql/schema.sql`.
+4. Verifica que la API responda en `GET /api/health/`, comprueba los endpoints activos, el panel `/admin/` y guarda las evidencias actualizadas en `docs/evidencias/`.
+5. Confirma que `git status` no incluya `.env`, `venv/`, `__pycache__/`, `*.pyc`, `db.sqlite3` ni temporales del IDE.
 
 ## Pull Requests
 
