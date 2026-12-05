@@ -9,8 +9,8 @@ tipo: descripción breve
 ```
 
 El alcance es opcional. Úsalo cuando identifique con claridad el módulo o la
-capa afectada (`docker`, `config`, `models`, `serializers`, `views`, `urls`,
-`admin`, `profesores`, `aprendices`, `cursos`, `inscripciones`,
+capa afectada (`docker`, `sql`, `config`, `models`, `serializers`, `views`,
+`urls`, `admin`, `profesores`, `aprendices`, `cursos`, `inscripciones`,
 `calificaciones`, `informes`, `docs`).
 Procura que el encabezado tenga hasta 72 caracteres y evita cerrarlo con un punto.
 
