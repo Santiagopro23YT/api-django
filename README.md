@@ -34,7 +34,7 @@ El modelo relacional conserva las entidades, validaciones y reglas de evaluació
 - Con 3 o más calificaciones, el resultado es **`Aprobado`** si el promedio es mayor o igual a **`3.0`**, o **`Reprobado`** si es inferior.
 - Solo se permite gestionar calificaciones sobre inscripciones válidas de cursos asignados al profesor responsable.
 
-## Endpoints previstos
+## Endpoints
 
 | Método | Ruta | Descripción |
 |---|---|---|
@@ -127,6 +127,7 @@ Si se consume la API desde otro equipo o desde un cliente web en otro origen:
 | Listado y formulario `GET/POST /api/aprendices/` en ejecución | [05-api-aprendices.png](docs/evidencias/05-api-aprendices.png) |
 | Evaluación `GET /api/inscripciones/1/calificaciones/` (promedio y resultado) | [06-api-inscripcion-calificaciones.png](docs/evidencias/06-api-inscripcion-calificaciones.png) |
 | Informe consolidado `GET /api/cursos/1/informe/` en ejecución | [07-api-curso-informe.png](docs/evidencias/07-api-curso-informe.png) |
+| Documentación interactiva Swagger UI (`/api/docs/`) | [08-swagger-docs.png](docs/evidencias/08-swagger-docs.png) |
 
 ## Documentación
 

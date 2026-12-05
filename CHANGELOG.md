@@ -17,10 +17,10 @@ Registro de los commits del repositorio, agrupados por la integración (Pull Req
 | **RNF2** | Configuración por variables de entorno en `.env` y plantilla `.env.example` | [`caef462`](https://github.com/Santiagopro23YT/prueba/commit/caef462) |
 | **RNF3** | `.gitignore` para `.env`, `venv/`, `__pycache__/`, `db.sqlite3` e IDE | [`caef462`](https://github.com/Santiagopro23YT/prueba/commit/caef462) |
 | **RNF4** | Validaciones de dominio, códigos HTTP estándar y respuestas JSON claras | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`4ebecc5`](https://github.com/Santiagopro23YT/prueba/commit/4ebecc5), [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4), [`4c049bc`](https://github.com/Santiagopro23YT/prueba/commit/4c049bc), [`057a7bf`](https://github.com/Santiagopro23YT/prueba/commit/057a7bf) |
-| **RNF5** | Documentación interactiva OpenAPI / Swagger (`drf-spectacular`) y panel `/admin/` | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625) *(panel `/admin/`; Swagger pendiente)* |
-| **RNF6** | Documentación del repositorio (`README.md`, `CONTRIBUTING.md`, `docs/COMMITS.md`, `CHANGELOG.md`) y evidencias de ejecución en `docs/evidencias/` | [`315ea52`](https://github.com/Santiagopro23YT/prueba/commit/315ea52), [`8b13fd2`](https://github.com/Santiagopro23YT/prueba/commit/8b13fd2), [`ce7320d`](https://github.com/Santiagopro23YT/prueba/commit/ce7320d), [`59c8262`](https://github.com/Santiagopro23YT/prueba/commit/59c8262), [`2f9c3a2`](https://github.com/Santiagopro23YT/prueba/commit/2f9c3a2), [`f15c846`](https://github.com/Santiagopro23YT/prueba/commit/f15c846), [`63841f7`](https://github.com/Santiagopro23YT/prueba/commit/63841f7), [`3035e95`](https://github.com/Santiagopro23YT/prueba/commit/3035e95) |
+| **RNF5** | Documentación interactiva OpenAPI / Swagger (`drf-spectacular`) y panel `/admin/` | [`2a88931`](https://github.com/Santiagopro23YT/prueba/commit/2a88931), [`e5e2625`](https://github.com/Santiagopro23YT/prueba/commit/e5e2625), [`c3095b6`](https://github.com/Santiagopro23YT/prueba/commit/c3095b6) |
+| **RNF6** | Documentación del repositorio (`README.md`, `CONTRIBUTING.md`, `docs/COMMITS.md`, `CHANGELOG.md`) y evidencias de ejecución en `docs/evidencias/` | [`315ea52`](https://github.com/Santiagopro23YT/prueba/commit/315ea52), [`8b13fd2`](https://github.com/Santiagopro23YT/prueba/commit/8b13fd2), [`ce7320d`](https://github.com/Santiagopro23YT/prueba/commit/ce7320d), [`59c8262`](https://github.com/Santiagopro23YT/prueba/commit/59c8262), [`2f9c3a2`](https://github.com/Santiagopro23YT/prueba/commit/2f9c3a2), [`f15c846`](https://github.com/Santiagopro23YT/prueba/commit/f15c846), [`63841f7`](https://github.com/Santiagopro23YT/prueba/commit/63841f7), [`3035e95`](https://github.com/Santiagopro23YT/prueba/commit/3035e95), [`8058455`](https://github.com/Santiagopro23YT/prueba/commit/8058455) |
 
-## [En preparación] — API de Gestión Académica (Django + DRF + PostgreSQL)
+## [1.0.0] — API de Gestión Académica (Django + DRF + PostgreSQL)
 
 Adaptación del proyecto de consola [`sistema-gestion-academica`](https://github.com/Santiagopro23YT/sistema-gestion-academica) —originalmente con datos en memoria— hacia una API REST con **Python**, **Django**, **Django REST Framework** y persistencia relacional en **PostgreSQL**.
 
@@ -59,7 +59,12 @@ Adaptación del proyecto de consola [`sistema-gestion-academica`](https://github
 - [`4d42cd4`](https://github.com/Santiagopro23YT/prueba/commit/4d42cd4) feat(views): exponer crud y consultas de profesores, aprendices y cursos — **RF2, RF3, RF4, RNF4**
 - [`3035e95`](https://github.com/Santiagopro23YT/prueba/commit/3035e95) docs: agregar evidencias y changelog del entregable 3 — **RNF6**
 
-### Entregable 4 — Inscripciones, calificaciones e informes académicos
+### Entregable 4 — Inscripciones, calificaciones e informes académicos ([#22](https://github.com/Santiagopro23YT/prueba/pull/22), [#23](https://github.com/Santiagopro23YT/prueba/pull/23), [#24](https://github.com/Santiagopro23YT/prueba/pull/24))
 
 - [`4c049bc`](https://github.com/Santiagopro23YT/prueba/commit/4c049bc) feat(serializers): crear serializers de inscripciones y calificaciones — **RF5, RF6, RNF4**
 - [`057a7bf`](https://github.com/Santiagopro23YT/prueba/commit/057a7bf) feat(views): exponer inscripciones, calificaciones e informes academicos — **RF5, RF6, RF7, RNF4**
+- [`8058455`](https://github.com/Santiagopro23YT/prueba/commit/8058455) docs: agregar evidencias y changelog del entregable 4 — **RNF6**
+
+### Entregable 5 — Documentación Swagger (`drf-spectacular`) y cierre final
+
+- [`c3095b6`](https://github.com/Santiagopro23YT/prueba/commit/c3095b6) feat(config): configurar swagger y redoc con drf-spectacular — **RNF5**
